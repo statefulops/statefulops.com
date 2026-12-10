@@ -21,6 +21,7 @@
   --radius: 12px;
   --max: 1120px;
   --narrow: 740px;
+  --post: 860px;
   --gutter: 20px;
   color-scheme: light;
 }
@@ -87,6 +88,7 @@ p { margin: 0 0 1em; }
 .container-narrow { width: 100%; max-width: var(--narrow); margin: 0 auto; padding: 0 var(--gutter); }
 .muted { color: var(--muted); }
 .measure { max-width: var(--narrow); }
+.post.container-narrow { max-width: var(--post); }
 .lead { font-size: 1.2rem; color: var(--muted); }
 .eyebrow {
   text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; font-weight: 600;
