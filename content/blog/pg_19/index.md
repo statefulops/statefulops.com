@@ -145,7 +145,7 @@ cluster1   cluster1-pgbouncer.pg-operator.svc   ready    3          3           
 Once it is ready, check the pods are running OK; you should have something similar to this:
 
 ```shell
-kubectl get po -o wide
+kubectl get po
 ```
 
 ```text
