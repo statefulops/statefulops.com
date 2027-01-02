@@ -14,6 +14,12 @@ Statefulops is where I write up the things I wish were written down when I was f
 - **Hands-on.** I'm happy to dig into query plans, configs and dashboards alongside your team.
 - **Knowledge transfer.** The goal is to leave your team more capable, not dependent on me.
 
+## How I use AI
+
+I use AI to speed up my work, not to replace me. It helps with things like drafting posts, writing scripts and working through problems.
+
+Nothing goes out on its say-so. I review everything before it's published or used, and I decide what stays, what changes and what gets thrown away. AI can be confidently wrong, and knowing when it is comes from experience. If something here is wrong, that's my mistake, not the tool's.
+
 ## Get in touch
 
 The best place to find me is on [LinkedIn](https://www.linkedin.com/in/neil-a-5750885), or follow along via the [RSS feed](/index.xml).
