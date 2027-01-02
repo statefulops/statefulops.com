@@ -1,6 +1,6 @@
 ---
 title: "Statefulops"
-eyebrow: "Database consulting"
+eyebrow: "Databases and Kubernetes"
 headline: "Keep your data fast, safe and boring."
-lead: "Statefulops helps engineering teams design, run and scale the databases their business depends on. This is where I write about what I have learnt along the way."
+lead: "Practical guides to running databases and Kubernetes in production, and what I have learnt along the way."
 ---

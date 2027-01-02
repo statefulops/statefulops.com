@@ -1,6 +1,6 @@
 # statefulops.com
 
-Hugo site for Statefulops, a database consultancy. It uses a small custom theme in `layouts/` with no external theme or submodules.
+Hugo site for Statefulops, a blog about databases and Kubernetes. It uses a small custom theme in `layouts/` with no external theme or submodules.
 
 ## Requirements
 

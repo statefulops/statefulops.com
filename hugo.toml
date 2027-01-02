@@ -14,8 +14,8 @@ capitalizeListTitles = false
   series = "series"
 
 [params]
-  description = "Independent database consulting. Practical advice on designing, running and scaling the stateful systems your business depends on."
-  tagline = "Database consulting for teams that run stateful systems in production."
+  description = "Practical writing on running databases, Kubernetes and other stateful systems in production."
+  tagline = "Practical writing on databases and Kubernetes in production."
   # Fallback social-share image (static path) used when a post has no `images` front matter.
   images = ["images/statefulops-og.png"]
   # Contact details: only the links that are set are shown.
@@ -28,8 +28,8 @@ capitalizeListTitles = false
 
   [params.author]
     name = "Neil Armitage"
-    role = "Founder & Principal Consultant"
-    bio = "Over three decades as a MySQL and Oracle DBA, now helping teams design, run and scale databases and stateful workloads, on VMs, in the cloud and on Kubernetes."
+    role = "Platform engineer and DBA"
+    bio = "Over three decades as a MySQL and Oracle DBA, now working on platforms and writing about running databases and stateful workloads on VMs, in the cloud and on Kubernetes."
 
 [menus]
   [[menus.main]]
